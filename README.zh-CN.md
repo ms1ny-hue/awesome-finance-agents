@@ -355,6 +355,7 @@ flowchart TB
 - [accounted](https://github.com/erp-mafia/accounted) - 为 agent 操作而设计的开源 ERP。
 - [cfo-stack](https://github.com/MikeChongCan/cfo-stack) - 基于 Beancount 的 AI CFO 流程：导入、分类、对账、报表与税务 Skill。
 - [tracemodel](https://github.com/datayoga-io/tracemodel) - 供 agent 从财报和报告中填数的模型层：数值经校验并保留来源，记入版本化日志，并由勾稽检查与审阅把关。
+- [stripe-mongodb-payment-workflows](https://github.com/ms1ny-hue/stripe-mongodb-payment-workflows) - 将 Stripe webhook 写入 MongoDB，用规则做支付对账，仅用可选的 AI 解释例外情况。
 
 ### 税务、发票与应付
 
