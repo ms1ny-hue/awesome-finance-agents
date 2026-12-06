@@ -358,6 +358,7 @@ Agents for bookkeeping, reconciliation, invoices, tax, and reporting, plus MCP a
 - [accounted](https://github.com/erp-mafia/accounted) - Open-source ERP designed to be operated by agents.
 - [cfo-stack](https://github.com/MikeChongCan/cfo-stack) - Beancount-based AI CFO workflow: import, classification, reconciliation, reports, and tax skills.
 - [tracemodel](https://github.com/datayoga-io/tracemodel) - Model layer that agents fill from filings and reports: values are validated, sourced, kept in a versioned log, and gated by tie-out checks and review.
+- [stripe-mongodb-payment-workflows](https://github.com/ms1ny-hue/stripe-mongodb-payment-workflows) - Stripe webhooks to MongoDB with rule-based reconciliation and optional AI exception explanations.
 
 ### Tax, invoicing, and payables
 
